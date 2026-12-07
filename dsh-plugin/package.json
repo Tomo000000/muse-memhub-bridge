@@ -1,0 +1,27 @@
+{
+  "name": "dsh-muse-feed",
+  "version": "0.1.0",
+  "description": "dsh 插件：右侧边栏「Muse 跟进」，同步 Muse 写到 ~/MuseBridge/followups 的跟进结果，有新推送自动打开",
+  "type": "module",
+  "private": true,
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

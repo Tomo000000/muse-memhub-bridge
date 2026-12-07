@@ -1,0 +1,4 @@
+# Bundle patch layer：装入本插件。浏览器半（lib/client.js，右侧边栏「Muse 跟进」）由 package.json 的 dsh.client + exports["./client"] 自动加载。
+- insert:
+    - id: muse-feed
+      name: dsh-muse-feed
